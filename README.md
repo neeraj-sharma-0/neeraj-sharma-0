@@ -68,7 +68,7 @@ Agentic AI system leveraging Python LangChain, LangGraph, LangSmith for automate
 
 A deliberately curated set of certifications validating production-facing capability across AI/MLOps platforms, cloud infrastructure, and security-by-design.
 
-### Gem Tier — Highest Signal & Rarity
+### Recent Certifications
 
 | Certification | Issuer | Focus |
 |---|---|---|
