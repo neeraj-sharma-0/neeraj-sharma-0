@@ -72,9 +72,10 @@ A deliberately curated set of certifications validating production-facing capabi
 
 | Certification | Issuer | Focus |
 |---|---|---|
-| <img src="https://github.com/neeraj-sharma-0/neeraj-sharma-0/raw/main/assets/certs/Neeraj_Sharma_Cyera_Certified_DSPM_Architect.png" width="48"/> **Certified DSPM Architect** | Cyera | DSPM · Data Discovery & Classification · Exposure Risk · AI Governance |
-| <img src="https://github.com/neeraj-sharma-0/neeraj-sharma-0/raw/main/assets/certs/Neeraj_Sharma_Cyera_Certified_DSPM_Fundamentals.png" width="48"/> **Certified DSPM Fundamentals** | Cyera | Secure AI Systems · Data Security · Zero Trust · LLM Security · MLSecOps |
-| <img src="https://github.com/neeraj-sharma-0/neeraj-sharma-0/raw/main/assets/certs/Neeraj_Sharma_LFS147x_Kubeflow_LinuxFoundation.png" width="48"/> **LFS147x: Introduction to AI/ML Toolkits with Kubeflow** | Linux Foundation | Kubeflow · MLOps · AI Infrastructure · Responsible AI · MLSecOps |
+| <img src="https://images.credly.com/size/340x340/images/2a36b3c9-830b-4260-86b7-4a80d25cfb86/blob" width="48" alt="IBM watsonx.data badge"/> **[IBM watsonx.data Technical Essentials](https://www.credly.com/badges/44a6f609-90aa-4948-98ed-64c3a534cb30/public_url)** | IBM | Open Data Lakehouse · Apache Iceberg · Presto · Apache Spark |
+| <img src="https://github.com/neeraj-sharma-0/neeraj-sharma-0/raw/main/assets/certs/Neeraj_Sharma_Cyera_Certified_DSPM_Architect.png" width="48" alt="Cyera DSPM Architect badge"/> **Certified DSPM Architect** | Cyera | DSPM · Data Discovery & Classification · Exposure Risk · AI Governance |
+| <img src="https://images.credly.com/size/340x340/images/f906b6db-2dc5-4908-b27d-8f05beec8dad/blob" width="48" alt="LFD259 Kubernetes for Developers badge"/> **[LFD259: Kubernetes for Developers](https://www.credly.com/badges/19579330-41b3-48d9-b632-6bd3943617ca/public_url)** | The Linux Foundation | Kubernetes · Containerized Applications · Deployment · Troubleshooting |
+| <img src="https://github.com/neeraj-sharma-0/neeraj-sharma-0/raw/main/assets/certs/Neeraj_Sharma_LFS147x_Kubeflow_LinuxFoundation.png" width="48" alt="Linux Foundation Kubeflow certificate"/> **LFS147x: Introduction to AI/ML Toolkits with Kubeflow** | The Linux Foundation | Kubeflow · MLOps · AI Infrastructure · Responsible AI · MLSecOps |
 
 ### University Programs
 
