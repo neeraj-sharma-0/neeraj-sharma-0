@@ -68,14 +68,17 @@ Agentic AI system leveraging Python LangChain, LangGraph, LangSmith for automate
 
 A deliberately curated set of certifications validating production-facing capability across AI/MLOps platforms, cloud infrastructure, and security-by-design.
 
+
 ### Recent Certifications
 
 | Certification | Issuer | Focus |
 |---|---|---|
-| <a href="https://www.credly.com/badges/44a6f609-90aa-4948-98ed-64c3a534cb30/public_url"><img src="https://images.credly.com/size/340x340/images/2a36b3c9-830b-4260-86b7-4a80d25cfb86/blob" width="48" alt="Verify IBM watsonx.data Technical Essentials on Credly"/></a> **IBM watsonx.data Technical Essentials** | IBM | Open Data Lakehouse · Apache Iceberg · Presto · Apache Spark |
+| <a href="https://graphacademy.neo4j.com/c/65432e89-8d62-4187-9ffb-213f86786262"><img src="https://github.com/neeraj-sharma-0/neeraj-sharma-0/raw/main/assets/certs/Neeraj_Sharma_Neo4j_Certified_Professional.png" width="48" alt="Verify Neo4j Certified Professional"/></a> **[Neo4j Certified Professional](https://graphacademy.neo4j.com/c/65432e89-8d62-4187-9ffb-213f86786262)** | Neo4j GraphAcademy | Graph Databases · Cypher · Graph Data Modeling · Query Optimization · Graph-Based Intelligence |
+| <a href="https://www.credly.com/badges/44a6f609-90aa-4948-98ed-64c3a534cb30/public_url"><img src="[[https://images.credly.com/size/340x340/images/2a36b3c9-830d-4260-86b7-4a80d25cfb86/blob](https://www.credly.com/badges/44a6f609-90aa-4948-98ed-64c3a534cb30/public_url](https://github.com/neeraj-sharma-0/neeraj-sharma-0/raw/main/assets/certs/Neeraj_Sharma_IBM_WatsonX_Data_Techinical_Essentials.png))" width="48" alt="Verify IBM watsonx.data Technical Essentials on Credly"/></a> **IBM watsonx.data Technical Essentials** | IBM | Open Data Lakehouse · Apache Iceberg · Presto · Apache Spark |
 | <img src="https://github.com/neeraj-sharma-0/neeraj-sharma-0/raw/main/assets/certs/Neeraj_Sharma_Cyera_Certified_DSPM_Architect.png" width="48" alt="Cyera DSPM Architect badge"/> **Certified DSPM Architect** | Cyera | DSPM · Data Discovery & Classification · Exposure Risk · AI Governance |
 | <a href="https://www.credly.com/badges/19579330-41b3-48d9-b632-6bd3943617ca/public_url"><img src="https://images.credly.com/size/340x340/images/f906b6db-2dc5-4908-b27d-8f05beec8dad/blob" width="48" alt="Verify LFD259 Kubernetes for Developers on Credly"/></a> **LFD259: Kubernetes for Developers** | The Linux Foundation | Kubernetes · Containerized Applications · Deployment · Troubleshooting |
 | <img src="https://github.com/neeraj-sharma-0/neeraj-sharma-0/raw/main/assets/certs/Neeraj_Sharma_LFS147x_Kubeflow_LinuxFoundation.png" width="48" alt="Linux Foundation Kubeflow certificate"/> **LFS147x: Introduction to AI/ML Toolkits with Kubeflow** | The Linux Foundation | Kubeflow · MLOps · AI Infrastructure · Responsible AI · MLSecOps |
+
 
 ### University Programs
 
